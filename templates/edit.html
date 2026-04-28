@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Edit</title>
+    </head>
+    <body>
+        <form method="POST" action="/update/{{student.id}}">
+        name:<input type="text" name="name" value="{{student.name}}"><br><br>
+        age:<input type="number" name="age" min="1" max="120" value="{{student.age}}"><br><br>
+        course:<input type="text" name="course" value="{{student.course}}"><br><br>
+        <button type="submit">Update</button>
+        </form>
+    </body>
+</html>

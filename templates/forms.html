@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User registration</title>
+    </head>
+    <body>
+        <form method="POST" action="/add">
+        <h1>User Form</h1>
+        name:<input type="text" name="name"><br>
+        age:<input type="number" name="age" min="1" max="120"><br>
+        course:<input type="text" name="course"><br>
+        <button type="submit">Add</button>
+        </form>
+        <h2>Filter</h2>
+        <form method="GET" action="/filter">
+            age:<input type="number" name="age"><br><br>
+            course:<input type="text" name="course"><br><br>
+            <button type="submit">Filter</button>
+        </form>
+        <table border="1">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>DELETE</th>
+                <th>EDIT</th>
+            </tr>
+            {% for s in students.items %}
+            <tr>
+                <td>{{s.id}}</td>
+                <td>{{s.name}}</td>
+                <td>{{s.age}}</td>
+                <td>{{s.course}}</td>
+                <td><a href="/delete/{{s.id}}">Delete</a></td>
+                <td><a href="/edit/{{s.id}}">Edit</a></td>
+            
+            </tr>
+            {% endfor %}
+            
+        </table>
+        <br>
+        <br>
+        <br><br>
+
+<!-- {% if students.has_prev %}
+<a href="/filter?age={{request.args.get('age')}}&course={{request.args.get('course')}}&page={{students.prev_num}}">Previous</a>
+
+
+{% endif %}
+
+{% if students.has_next %}
+<a href="/filter?age={{request.args.get('age')}}&course={{request.args.get('course')}}&page={{students.next_num}}">Next</a>
+{% endif %} -->
+{% if students.has_prev %}
+    {% if request.args.get('age') or request.args.get('course') %}
+        <a href="/filter?age={{request.args.get('age','')}}&course={{request.args.get('course','')}}&page={{students.prev_num}}">Previous</a>
+    {% else %}
+        <a href="/?page={{students.prev_num}}">Previous</a>
+    {% endif %}
+{% endif %}
+
+{% if students.has_next %}
+    {% if request.args.get('age') or request.args.get('course') %}
+        <a href="/filter?age={{request.args.get('age','')}}&course={{request.args.get('course','')}}&page={{students.next_num}}">Next</a>
+    {% else %}
+        <a href="/?page={{students.next_num}}">Next</a>
+    {% endif %}
+{% endif %}
+        
+    </body>
+</html>
