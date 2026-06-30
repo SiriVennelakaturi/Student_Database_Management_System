@@ -1,11 +1,8 @@
-```markdown
-# 🎓 Student Management System (Flask + SQLAlchemy)
+---------------------------🎓 Student Management System (Flask + SQLAlchemy)----------------------------------
 
 A web-based Student Management System built using Flask and SQLAlchemy ORM that allows users to efficiently manage student records with features like CRUD operations, filtering, and pagination.
 
----
-
-## 🚀 Features
+🚀 Features
 
 - ➕ Add new students  
 - 📋 View student records  
@@ -15,20 +12,15 @@ A web-based Student Management System built using Flask and SQLAlchemy ORM that 
 - 📄 Pagination for large datasets  
 - 🎯 Case-insensitive course search  
 
----
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 - **Backend:** Flask (Python)  
 - **Database:** SQLite  
 - **ORM:** SQLAlchemy  
 - **Frontend:** HTML, Jinja2 Templates  
 
----
-
-## 📂 Project Structure
-
-```
+📂 Project Structure
 
 project/
 │
@@ -38,70 +30,48 @@ project/
 │   ├── forms.html
 │   └── edit.html
 
-```
 
----
-
-## ⚙️ Installation & Setup
+⚙️ Installation & Setup
 
 1. Clone the repository  
-```
 
 git clone [https://github.com/your-username/student-management-system.git](https://github.com/your-username/student-management-system.git)
 
-```
-
 2. Navigate to project folder  
-```
 
 cd student-management-system
 
-```
-
 3. Install dependencies  
-```
 
 pip install flask flask-sqlalchemy
 
-```
 
 4. Run the application  
-```
 
 python app.py
 
-```
 
 5. Open in browser  
-```
-
 [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
 
-```
+📊 Functional Overview
 
----
-
-## 📊 Functional Overview
-
-### 🔹 Add Student  
+ 🔹 Add Student  
 Users can add student details including name, age, and course.
 
-### 🔹 View Students  
+ 🔹 View Students  
 Displays all students in a table with pagination.
 
-### 🔹 Update Student  
+ 🔹 Update Student  
 Allows editing existing student details.
 
-### 🔹 Delete Student  
+ 🔹 Delete Student  
 Removes student record from the database.
-
-### 🔹 Filter Feature  
+ 🔹 Filter Feature  
 - Filter by age (greater than condition)  
-- Filter by course (case-insensitive search)  
+- Filter by course (case-insensitive search) 
 
----
-
-## 🧠 Key Concepts Used
+🧠 Key Concepts Used
 
 - Flask Routing  
 - SQLAlchemy ORM  
@@ -110,24 +80,13 @@ Removes student record from the database.
 - Dynamic Filtering  
 - Jinja2 Templating  
 
----
-
-## 💡 Future Improvements
+💡 Future Improvements
 
 - Add authentication system (login/register)  
 - Convert to REST API  
 - Use modern frontend (React)  
-- Deploy on cloud  
+- Deploy on cloud 
 
----
-
-## 👩‍💻 Author
+👩‍💻 Author
 
 Katuri Siri Vennela  
-
----
-
-## ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub!
-```
